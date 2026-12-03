@@ -1,0 +1,79 @@
+{
+  "entorno": {
+    "etiqueta": "edge_1cpu_1gb",
+    "en_contenedor": true,
+    "sistema": "Linux 5.15.167.4-microsoft-standard-WSL2",
+    "procesador": "x86_64",
+    "nucleos_visibles": 18,
+    "hilos_torch": 1,
+    "cpus_limite": 1.0,
+    "memoria_limite_mb": 1024,
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "opencv": "5.0.0",
+    "ultralytics": "8.4.224"
+  },
+  "arranque": {
+    "importacion_s": 4.14762810000002,
+    "carga_modelo_s": 0.2531169009998848,
+    "total_s": 4.400745000999905
+  },
+  "lote": [
+    {
+      "modo": "individual",
+      "imagenes": 90,
+      "total_s": 3.9665975810000873,
+      "img_por_s": 22.689470802659176,
+      "ms_por_img": 44.073306455556526,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 4",
+      "imagenes": 90,
+      "total_s": 4.3418696469998395,
+      "img_por_s": 20.72839751469474,
+      "ms_por_img": 48.24299607777599,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 8",
+      "imagenes": 90,
+      "total_s": 4.41288544300005,
+      "img_por_s": 20.39481902770957,
+      "ms_por_img": 49.03206047777834,
+      "errores": 0
+    }
+  ],
+  "video": [
+    {
+      "fotogramas": 572,
+      "media_ms": 38.86080549475823,
+      "p50_ms": 35.119097999995574,
+      "p95_ms": 64.88699700003053,
+      "max_ms": 89.7283009999228,
+      "fps_sostenidos": 25.732868561741103,
+      "presupuesto_ms": 33.333333333333336,
+      "fuera_de_presupuesto": 319,
+      "pct_fuera": 55.76923076923077,
+      "cada_n": 1,
+      "fps_origen": 30.0,
+      "con_deteccion": 572
+    },
+    {
+      "fotogramas": 286,
+      "media_ms": 31.22774198950808,
+      "p50_ms": 29.98607000017728,
+      "p95_ms": 40.6460290000723,
+      "max_ms": 44.2247259998112,
+      "fps_sostenidos": 32.02280844820547,
+      "presupuesto_ms": 66.66666666666667,
+      "fuera_de_presupuesto": 0,
+      "pct_fuera": 0.0,
+      "cada_n": 2,
+      "fps_origen": 30.0,
+      "con_deteccion": 286
+    }
+  ],
+  "memoria_pico_mb": 546.89453125,
+  "fecha": "2026-12-02 22:48:20"
+}

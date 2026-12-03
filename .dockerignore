@@ -1,0 +1,12 @@
+# Archivos que NO deben copiarse a la imagen de Docker.
+# Hacen la imagen más pesada o no tienen sentido dentro del contenedor.
+outputs/
+evidencia/
+scripts/
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+.git/
+*.md
+!README.md

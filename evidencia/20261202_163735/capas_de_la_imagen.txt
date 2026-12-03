@@ -1,0 +1,25 @@
+IMAGE          CREATED         CREATED BY                                      SIZE      COMMENT
+2b0107845cbd   2 seconds ago   CMD ["--carpeta" "data/ejemplos" "--lote" "4…   0B        buildkit.dockerfile.v0
+<missing>      2 seconds ago   ENTRYPOINT ["python" "src/detectar.py"]         0B        buildkit.dockerfile.v0
+<missing>      2 seconds ago   USER app                                        0B        buildkit.dockerfile.v0
+<missing>      2 seconds ago   RUN |1 TORCH_INDEX=https://download.pytorch.…   9.32kB    buildkit.dockerfile.v0
+<missing>      3 seconds ago   COPY src/ src/ # buildkit                       56.7kB    buildkit.dockerfile.v0
+<missing>      3 seconds ago   COPY data/ data/ # buildkit                     11.8MB    buildkit.dockerfile.v0
+<missing>      3 seconds ago   COPY models/ models/ # buildkit                 5.48MB    buildkit.dockerfile.v0
+<missing>      3 seconds ago   COPY config/ config/ # buildkit                 2.79kB    buildkit.dockerfile.v0
+<missing>      3 seconds ago   RUN |1 TORCH_INDEX=https://download.pytorch.…   442MB     buildkit.dockerfile.v0
+<missing>      2 minutes ago   COPY requirements.txt . # buildkit              1.22kB    buildkit.dockerfile.v0
+<missing>      2 minutes ago   RUN |1 TORCH_INDEX=https://download.pytorch.…   1.01GB    buildkit.dockerfile.v0
+<missing>      3 minutes ago   ARG TORCH_INDEX=https://download.pytorch.org…   0B        buildkit.dockerfile.v0
+<missing>      3 minutes ago   WORKDIR /app                                    0B        buildkit.dockerfile.v0
+<missing>      3 minutes ago   ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFER…   0B        buildkit.dockerfile.v0
+<missing>      8 days ago      CMD ["python3"]                                 0B        buildkit.dockerfile.v0
+<missing>      8 days ago      RUN /bin/sh -c set -eux;  for src in idle3 p…   36B       buildkit.dockerfile.v0
+<missing>      8 days ago      RUN /bin/sh -c set -eux;   savedAptMark="$(a…   40.3MB    buildkit.dockerfile.v0
+<missing>      8 days ago      ENV PYTHON_SHA256=b5796915dc45ff745cfb4e990a…   0B        buildkit.dockerfile.v0
+<missing>      8 days ago      ENV PYTHON_VERSION=3.12.16                      0B        buildkit.dockerfile.v0
+<missing>      8 days ago      ENV GPG_KEY=7169605F62C751356D054A26A821E680…   0B        buildkit.dockerfile.v0
+<missing>      8 days ago      RUN /bin/sh -c set -eux;  apt-get update;  a…   8.52MB    buildkit.dockerfile.v0
+<missing>      8 days ago      ENV LANG=C.UTF-8                                0B        buildkit.dockerfile.v0
+<missing>      8 days ago      ENV PATH=/usr/local/bin:/usr/local/sbin:/usr…   0B        buildkit.dockerfile.v0
+<missing>      9 days ago      # debian.sh --arch 'amd64' out/ 'bookworm' '…   74.9MB    debuerreotype 0.17

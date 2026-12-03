@@ -1,0 +1,79 @@
+{
+  "entorno": {
+    "etiqueta": "contenedor_1h",
+    "en_contenedor": true,
+    "sistema": "Linux 5.15.167.4-microsoft-standard-WSL2",
+    "procesador": "x86_64",
+    "nucleos_visibles": 18,
+    "hilos_torch": 1,
+    "cpus_limite": null,
+    "memoria_limite_mb": null,
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "opencv": "5.0.0",
+    "ultralytics": "8.4.224"
+  },
+  "arranque": {
+    "importacion_s": 2.3987123699998847,
+    "carga_modelo_s": 0.24053190499989796,
+    "total_s": 2.6392442749997826
+  },
+  "lote": [
+    {
+      "modo": "individual",
+      "imagenes": 90,
+      "total_s": 3.0101399229997696,
+      "img_por_s": 29.898942342291537,
+      "ms_por_img": 33.445999144441885,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 4",
+      "imagenes": 90,
+      "total_s": 2.5398534600003586,
+      "img_por_s": 35.43511522117,
+      "ms_por_img": 28.220594000003985,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 8",
+      "imagenes": 90,
+      "total_s": 2.5749280660002114,
+      "img_por_s": 34.95243272554885,
+      "ms_por_img": 28.610311844446795,
+      "errores": 0
+    }
+  ],
+  "video": [
+    {
+      "fotogramas": 572,
+      "media_ms": 26.94430310489733,
+      "p50_ms": 26.511445000323874,
+      "p95_ms": 29.45539100028327,
+      "max_ms": 44.58973900000274,
+      "fps_sostenidos": 37.113596744621034,
+      "presupuesto_ms": 33.333333333333336,
+      "fuera_de_presupuesto": 9,
+      "pct_fuera": 1.5734265734265733,
+      "cada_n": 1,
+      "fps_origen": 30.0,
+      "con_deteccion": 572
+    },
+    {
+      "fotogramas": 286,
+      "media_ms": 27.705795318198952,
+      "p50_ms": 26.971862000209512,
+      "p95_ms": 32.27411000034408,
+      "max_ms": 41.66127400003461,
+      "fps_sostenidos": 36.09353164257066,
+      "presupuesto_ms": 66.66666666666667,
+      "fuera_de_presupuesto": 0,
+      "pct_fuera": 0.0,
+      "cada_n": 2,
+      "fps_origen": 30.0,
+      "con_deteccion": 286
+    }
+  ],
+  "memoria_pico_mb": 560.27734375,
+  "fecha": "2026-12-02 23:05:00"
+}

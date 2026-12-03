@@ -1,0 +1,79 @@
+{
+  "entorno": {
+    "etiqueta": "contenedor_9h",
+    "en_contenedor": true,
+    "sistema": "Linux 5.15.167.4-microsoft-standard-WSL2",
+    "procesador": "x86_64",
+    "nucleos_visibles": 18,
+    "hilos_torch": 9,
+    "cpus_limite": null,
+    "memoria_limite_mb": null,
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "opencv": "5.0.0",
+    "ultralytics": "8.4.224"
+  },
+  "arranque": {
+    "importacion_s": 3.8382426010002746,
+    "carga_modelo_s": 0.24158969600011915,
+    "total_s": 4.079832297000394
+  },
+  "lote": [
+    {
+      "modo": "individual",
+      "imagenes": 90,
+      "total_s": 3.5447417089999362,
+      "img_por_s": 25.389720151257887,
+      "ms_por_img": 39.38601898888818,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 4",
+      "imagenes": 90,
+      "total_s": 2.261933719999888,
+      "img_por_s": 39.78896428495016,
+      "ms_por_img": 25.132596888887647,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 8",
+      "imagenes": 90,
+      "total_s": 2.120671555000172,
+      "img_por_s": 42.43938661213038,
+      "ms_por_img": 23.563017277779686,
+      "errores": 0
+    }
+  ],
+  "video": [
+    {
+      "fotogramas": 572,
+      "media_ms": 48.17388481294815,
+      "p50_ms": 44.22274999978981,
+      "p95_ms": 65.15118100014661,
+      "max_ms": 269.022509000024,
+      "fps_sostenidos": 20.75813490821526,
+      "presupuesto_ms": 33.333333333333336,
+      "fuera_de_presupuesto": 550,
+      "pct_fuera": 96.15384615384616,
+      "cada_n": 1,
+      "fps_origen": 30.0,
+      "con_deteccion": 572
+    },
+    {
+      "fotogramas": 286,
+      "media_ms": 51.612253979042464,
+      "p50_ms": 49.69250399972225,
+      "p95_ms": 64.09059299994624,
+      "max_ms": 117.32093499995244,
+      "fps_sostenidos": 19.375243724214357,
+      "presupuesto_ms": 66.66666666666667,
+      "fuera_de_presupuesto": 10,
+      "pct_fuera": 3.4965034965034967,
+      "cada_n": 2,
+      "fps_origen": 30.0,
+      "con_deteccion": 286
+    }
+  ],
+  "memoria_pico_mb": 698.47265625,
+  "fecha": "2026-12-02 23:12:37"
+}

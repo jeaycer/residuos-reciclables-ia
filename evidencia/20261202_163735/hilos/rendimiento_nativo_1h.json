@@ -1,0 +1,79 @@
+{
+  "entorno": {
+    "etiqueta": "nativo_1h",
+    "en_contenedor": false,
+    "sistema": "Linux 5.15.167.4-microsoft-standard-WSL2",
+    "procesador": "x86_64",
+    "nucleos_visibles": 18,
+    "hilos_torch": 1,
+    "cpus_limite": null,
+    "memoria_limite_mb": null,
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "opencv": "5.0.0",
+    "ultralytics": "8.4.224"
+  },
+  "arranque": {
+    "importacion_s": 1.700543418000052,
+    "carga_modelo_s": 0.21465965299967138,
+    "total_s": 1.9152030709997234
+  },
+  "lote": [
+    {
+      "modo": "individual",
+      "imagenes": 90,
+      "total_s": 2.809256086000005,
+      "img_por_s": 32.03695115177187,
+      "ms_por_img": 31.213956511111164,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 4",
+      "imagenes": 90,
+      "total_s": 2.4652736519997234,
+      "img_por_s": 36.507103350168,
+      "ms_por_img": 27.391929466663594,
+      "errores": 0
+    },
+    {
+      "modo": "lote de 8",
+      "imagenes": 90,
+      "total_s": 2.4326253180001913,
+      "img_por_s": 36.99706622883752,
+      "ms_por_img": 27.029170200002127,
+      "errores": 0
+    }
+  ],
+  "video": [
+    {
+      "fotogramas": 572,
+      "media_ms": 24.57867501747247,
+      "p50_ms": 24.391180999828066,
+      "p95_ms": 26.27666499984116,
+      "max_ms": 31.1791579997589,
+      "fps_sostenidos": 40.68567566352217,
+      "presupuesto_ms": 33.333333333333336,
+      "fuera_de_presupuesto": 0,
+      "pct_fuera": 0.0,
+      "cada_n": 1,
+      "fps_origen": 30.0,
+      "con_deteccion": 572
+    },
+    {
+      "fotogramas": 286,
+      "media_ms": 24.598466080437998,
+      "p50_ms": 24.464261000048282,
+      "p95_ms": 26.196158999937325,
+      "max_ms": 27.857101999870792,
+      "fps_sostenidos": 40.65294139601871,
+      "presupuesto_ms": 66.66666666666667,
+      "fuera_de_presupuesto": 0,
+      "pct_fuera": 0.0,
+      "cada_n": 2,
+      "fps_origen": 30.0,
+      "con_deteccion": 286
+    }
+  ],
+  "memoria_pico_mb": 622.8046875,
+  "fecha": "2026-12-02 17:04:03"
+}

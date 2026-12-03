@@ -1,0 +1,458 @@
+
+======================================================================
+  0. Sistema
+======================================================================
+Wed Dec  2 16:37:35 CST 2026
+Equipo: Linux 5.15.167.4-microsoft-standard-WSL2 x86_64
+Núcleos lógicos: 18
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       3.7Gi        11Gi       466Mi       1.1Gi        11Gi
+Docker cliente 29.7.2 | servidor 29.7.2 (linux/amd64)
+Docker ve: 18 CPU, 16494915584 bytes de RAM
+
+======================================================================
+  1. Construcción de la imagen (residuos:1.0)
+======================================================================
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 5.02kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm
+#2 DONE 2.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 260B done
+#3 DONE 0.0s
+
+#4 [ 1/10] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#4 resolve docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 done
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 17.33MB 0.1s done
+#5 DONE 0.1s
+
+#4 [ 1/10] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#4 sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d 1.75kB / 1.75kB done
+#4 sha256:f4a31709c79ea38eafccf1234211e87d36625b5f9752d3df28319b43b48c0f23 5.68kB / 5.68kB done
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 0.2s
+#4 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 0B / 3.34MB 0.2s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 0B / 13.68MB 0.2s
+#4 sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 6.55kB / 6.55kB done
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 1.05MB / 13.68MB 0.9s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 2.10MB / 13.68MB 1.2s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 1.6s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 3.15MB / 13.68MB 1.6s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 4.19MB / 13.68MB 1.9s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 6.29MB / 13.68MB 2.4s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 4.19MB / 28.25MB 2.9s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 7.34MB / 13.68MB 2.9s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 8.39MB / 13.68MB 3.1s
+#4 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 1.05MB / 3.34MB 3.4s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 9.44MB / 13.68MB 3.6s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 10.49MB / 13.68MB 3.9s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 11.53MB / 13.68MB 4.8s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 6.29MB / 28.25MB 6.0s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 12.58MB / 13.68MB 6.0s
+#4 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 13.68MB / 13.68MB 6.4s done
+#4 sha256:700042941e8d4889ec9caa986c482ca1b8a4f738fba14472a8af8f7f178ea8cf 0B / 248B 6.4s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 8.39MB / 28.25MB 6.5s
+#4 sha256:700042941e8d4889ec9caa986c482ca1b8a4f738fba14472a8af8f7f178ea8cf 248B / 248B 6.5s done
+#4 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 2.10MB / 3.34MB 6.8s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 7.3s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 7.9s
+#4 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 3.15MB / 3.34MB 8.0s
+#4 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 3.34MB / 3.34MB 8.2s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 8.4s
+#4 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 3.34MB / 3.34MB 8.2s done
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 9.1s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 18.87MB / 28.25MB 9.5s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 20.97MB / 28.25MB 9.9s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 23.07MB / 28.25MB 10.3s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 25.17MB / 28.25MB 10.8s
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 11.1s
+#4 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#4 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 11.3s done
+#4 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.2s done
+#4 extracting sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 0.1s
+#4 extracting sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 0.1s done
+#4 extracting sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 0.1s
+#4 extracting sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 0.6s done
+#4 extracting sha256:700042941e8d4889ec9caa986c482ca1b8a4f738fba14472a8af8f7f178ea8cf done
+#4 DONE 13.4s
+
+#6 [ 2/10] WORKDIR /app
+#6 DONE 0.2s
+
+#7 [ 3/10] RUN pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchvision==0.29.2
+#7 1.151 Looking in indexes: https://download.pytorch.org/whl/cpu
+#7 2.116 Collecting torch==2.15.0
+#7 3.506   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (35 kB)
+#7 3.853 Collecting torchvision==0.29.2
+#7 3.965   Downloading https://download-r2.pytorch.org/whl/cpu/torchvision-0.29.2%2Bcpu-py3-none-manylinux_2_28_x86_64.whl.metadata (5.7 kB)
+#7 4.234 Collecting filelock (from torch==2.15.0)
+#7 4.428   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+#7 4.521 Collecting typing-extensions>=4.13.0 (from torch==2.15.0)
+#7 4.569   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#7 4.624 Collecting setuptools>=77.0.3 (from torch==2.15.0)
+#7 4.684   Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+#7 4.761 Collecting sympy>=1.13.3 (from torch==2.15.0)
+#7 4.792   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#7 4.907 Collecting networkx>=2.5.1 (from torch==2.15.0)
+#7 4.939   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+#7 5.011 Collecting jinja2 (from torch==2.15.0)
+#7 5.062   Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#7 5.160 Collecting fsspec>=0.8.5 (from torch==2.15.0)
+#7 5.195   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#7 5.790 Collecting numpy (from torchvision==0.29.2)
+#7 6.351   Downloading numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#7 7.047 Collecting pillow!=8.3.*,>=5.3.0 (from torchvision==0.29.2)
+#7 7.081   Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#7 7.224 Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.15.0)
+#7 7.259   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#7 7.344 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.15.0)
+#7 7.405   Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#7 7.450 Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl (209.5 MB)
+#7 40.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 6.8 MB/s eta 0:00:00
+#7 40.37 Downloading https://download-r2.pytorch.org/whl/cpu/torchvision-0.29.2%2Bcpu-py3-none-manylinux_2_28_x86_64.whl (1.7 MB)
+#7 40.70    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 5.4 MB/s eta 0:00:00
+#7 40.74 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#7 40.91 Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+#7 41.83    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 2.3 MB/s eta 0:00:00
+#7 41.86 Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#7 43.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 4.2 MB/s eta 0:00:00
+#7 43.65 Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+#7 43.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 8.5 MB/s eta 0:00:00
+#7 43.82 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#7 45.08    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 5.1 MB/s eta 0:00:00
+#7 45.13 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#7 45.20 Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+#7 45.30 Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+#7 45.34 Downloading numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+#7 48.10    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.7/16.7 MB 6.1 MB/s eta 0:00:00
+#7 48.17 Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#7 48.21 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#7 48.29    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 8.1 MB/s eta 0:00:00
+#7 48.63 Installing collected packages: mpmath, typing-extensions, sympy, setuptools, pillow, numpy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch, torchvision
+#7 67.40 Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 numpy-2.5.4 pillow-13.0.0 setuptools-78.1.0 sympy-1.14.0 torch-2.15.0+cpu torchvision-0.29.2+cpu typing-extensions-4.16.0
+#7 67.40 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#7 DONE 68.2s
+
+#8 [ 4/10] COPY requirements.txt .
+#8 DONE 0.0s
+
+#9 [ 5/10] RUN pip install -r requirements.txt  && pip uninstall -y opencv-python opencv-python-headless  && pip install --no-deps "opencv-python-headless==5.0.0.93"  && python -c "import ultralytics, cv2, torch; print('torch', torch.__version__, '| cv2', cv2.__version__)"
+#9 1.213 Requirement already satisfied: torch==2.15.0 in /usr/local/lib/python3.12/site-packages (from -r requirements.txt (line 16)) (2.15.0+cpu)
+#9 1.213 Requirement already satisfied: torchvision==0.29.2 in /usr/local/lib/python3.12/site-packages (from -r requirements.txt (line 17)) (0.29.2+cpu)
+#9 1.702 Collecting ultralytics==8.4.224 (from -r requirements.txt (line 18))
+#9 2.354   Downloading ultralytics-8.4.224-py3-none-any.whl.metadata (46 kB)
+#9 2.578 Requirement already satisfied: numpy>=1.26 in /usr/local/lib/python3.12/site-packages (from -r requirements.txt (line 19)) (2.5.4)
+#9 2.684 Collecting pyyaml>=6.0 (from -r requirements.txt (line 20))
+#9 2.743   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#9 2.747 Requirement already satisfied: filelock in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (4.2.4)
+#9 2.747 Requirement already satisfied: typing-extensions>=4.13.0 in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (4.16.0)
+#9 2.747 Requirement already satisfied: setuptools>=77.0.3 in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (78.1.0)
+#9 2.748 Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (1.14.0)
+#9 2.748 Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (3.7)
+#9 2.748 Requirement already satisfied: jinja2 in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (3.1.6)
+#9 2.749 Requirement already satisfied: fsspec>=0.8.5 in /usr/local/lib/python3.12/site-packages (from torch==2.15.0->-r requirements.txt (line 16)) (2026.9.0)
+#9 2.751 Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in /usr/local/lib/python3.12/site-packages (from torchvision==0.29.2->-r requirements.txt (line 17)) (13.0.0)
+#9 4.172 Collecting matplotlib>=3.3.0 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 4.217   Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+#9 4.524 Collecting opencv-python!=4.13.0.90,>=4.7.0 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 4.665   Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+#9 4.994 Collecting requests>=2.23.0 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 5.134   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#9 5.499 Collecting psutil>=5.8.0 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 5.548   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+#9 5.980 Collecting polars>=0.20.0 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 6.009   Downloading polars-2.2.0-py3-none-any.whl.metadata (12 kB)
+#9 6.066 Collecting nvidia-ml-py>=12.0.0 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 6.143   Downloading nvidia_ml_py-13.615.71-py3-none-any.whl.metadata (9.7 kB)
+#9 6.203 Collecting ultralytics-thop>=2.2.4 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 6.231   Downloading ultralytics_thop-2.2.5-py3-none-any.whl.metadata (14 kB)
+#9 6.306 Collecting ultralytics-platform>=0.1.102 (from ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 6.334   Downloading ultralytics_platform-0.1.127-py3-none-any.whl.metadata (18 kB)
+#9 6.533 Collecting contourpy>=1.0.1 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 6.595   Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#9 6.704 Collecting cycler>=0.10 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 6.770   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#9 7.095 Collecting fonttools>=4.28.2 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 7.134   Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+#9 7.539 Collecting kiwisolver>=1.3.1 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 7.575   Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#9 7.631 Collecting packaging>=20.0 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 7.658   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#9 7.717 Collecting pyparsing>=3 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 7.747   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#9 7.788 Collecting python-dateutil>=2.7 (from matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 7.854   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#9 8.114 Collecting polars-runtime-32==2.2.0 (from polars>=0.20.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 8.170   Downloading polars_runtime_32-2.2.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+#9 8.557 Collecting charset_normalizer<4,>=2 (from requests>=2.23.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 8.765   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#9 8.853 Collecting idna<4,>=2.5 (from requests>=2.23.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 8.913   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 8.969 Collecting urllib3<3,>=1.26 (from requests>=2.23.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 8.998   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#9 9.055 Collecting certifi>=2023.5.7 (from requests>=2.23.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 9.086   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#9 9.094 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.12/site-packages (from sympy>=1.13.3->torch==2.15.0->-r requirements.txt (line 16)) (1.3.0)
+#9 9.136 Collecting httpx<1,>=0.28 (from ultralytics-platform>=0.1.102->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 9.162   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+#9 9.171 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.12/site-packages (from jinja2->torch==2.15.0->-r requirements.txt (line 16)) (3.0.3)
+#9 9.258 Collecting anyio (from httpx<1,>=0.28->ultralytics-platform>=0.1.102->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 9.299   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 9.399 Collecting httpcore==1.* (from httpx<1,>=0.28->ultralytics-platform>=0.1.102->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 9.444   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#9 9.586 Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.28->ultralytics-platform>=0.1.102->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 9.774   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 10.26 Collecting tzdata (from python-dateutil>=2.7->matplotlib>=3.3.0->ultralytics==8.4.224->-r requirements.txt (line 18))
+#9 10.39   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 10.49 Downloading ultralytics-8.4.224-py3-none-any.whl (1.5 MB)
+#9 12.94    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 651.8 kB/s eta 0:00:00
+#9 13.19 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+#9 14.23    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 873.5 kB/s eta 0:00:00
+#9 14.36 Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+#9 24.27    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 1.2 MB/s eta 0:00:00
+#9 24.32 Downloading nvidia_ml_py-13.615.71-py3-none-any.whl (58 kB)
+#9 24.37 Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (79.2 MB)
+#9 66.39    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.2/79.2 MB 2.3 MB/s eta 0:00:00
+#9 66.44 Downloading polars-2.2.0-py3-none-any.whl (1.0 MB)
+#9 66.62    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 5.9 MB/s eta 0:00:00
+#9 66.80 Downloading polars_runtime_32-2.2.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (52.1 MB)
+#9 90.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.1/52.1 MB 2.3 MB/s eta 0:00:00
+#9 90.61 Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+#9 90.67 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#9 90.71 Downloading ultralytics_platform-0.1.127-py3-none-any.whl (106 kB)
+#9 90.76 Downloading ultralytics_thop-2.2.5-py3-none-any.whl (32 kB)
+#9 90.79 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#9 90.84 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+#9 90.92 Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+#9 91.01 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#9 91.04 Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+#9 92.50    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 4.6 MB/s eta 0:00:00
+#9 92.53 Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+#9 92.57 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#9 92.61 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 92.69 Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+#9 93.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 4.2 MB/s eta 0:00:00
+#9 93.05 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#9 93.10 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#9 93.14 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#9 93.21 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#9 93.27 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 93.32 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 93.42 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 93.61 Installing collected packages: nvidia-ml-py, urllib3, tzdata, pyyaml, pyparsing, psutil, polars-runtime-32, packaging, opencv-python, kiwisolver, idna, h11, fonttools, cycler, contourpy, charset_normalizer, certifi, requests, python-dateutil, polars, httpcore, anyio, ultralytics-thop, matplotlib, httpx, ultralytics-platform, ultralytics
+#9 98.55 Successfully installed anyio-4.16.0 certifi-2026.11.20 charset_normalizer-3.5.3 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.20 kiwisolver-1.5.1 matplotlib-3.11.2 nvidia-ml-py-13.615.71 opencv-python-5.1.0.95 packaging-26.4 polars-2.2.0 polars-runtime-32-2.2.0 psutil-7.2.2 pyparsing-3.3.3 python-dateutil-4.0.0 pyyaml-6.0.4 requests-2.34.2 tzdata-2026.6 ultralytics-8.4.224 ultralytics-platform-0.1.127 ultralytics-thop-2.2.5 urllib3-2.8.0
+#9 98.55 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 99.57 Found existing installation: opencv-python 5.1.0.95
+#9 99.58 Uninstalling opencv-python-5.1.0.95:
+#9 99.58   Successfully uninstalled opencv-python-5.1.0.95
+#9 99.60 WARNING: Skipping opencv-python-headless as it is not installed.
+#9 99.61 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 100.9 Collecting opencv-python-headless==5.0.0.93
+#9 101.1   Downloading opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (19 kB)
+#9 101.1 Downloading opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl (61.2 MB)
+#9 147.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.2/61.2 MB 1.5 MB/s eta 0:00:00
+#9 147.2 Installing collected packages: opencv-python-headless
+#9 147.8 Successfully installed opencv-python-headless-5.0.0.93
+#9 147.8 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 149.2 Creating new Ultralytics Settings v0.0.8 file ✅ 
+#9 149.2 View Ultralytics Settings with 'yolo settings' or at '/app/.config/Ultralytics/settings.json'
+#9 149.2 Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+#9 149.2 torch 2.15.0+cpu | cv2 5.0.0
+#9 DONE 149.6s
+
+#10 [ 6/10] COPY config/ config/
+#10 DONE 0.0s
+
+#11 [ 7/10] COPY models/ models/
+#11 DONE 0.0s
+
+#12 [ 8/10] COPY data/ data/
+#12 DONE 0.1s
+
+#13 [ 9/10] COPY src/ src/
+#13 DONE 0.0s
+
+#14 [10/10] RUN useradd --create-home --uid 1000 app  && mkdir -p outputs  && chown -R app:app outputs /app/.config  && chmod -R a+rwX outputs /app/.config
+#14 DONE 0.3s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 2.6s done
+#15 writing image sha256:2b0107845cbd104b1833ce180a5945a8a6638054b666125e6cedb7b1cf44016e done
+#15 naming to docker.io/library/residuos:1.0 done
+#15 DONE 2.6s
+Tiempo de construcción: 237 s
+Tamaño de la imagen: 1523 MB
+Capas de la imagen guardadas en evidencia/20261202_163735/capas_de_la_imagen.txt
+
+======================================================================
+  2. Demo por defecto: docker run --rm residuos:1.0
+======================================================================
+Modelo modelo_residuos_ampliado.pt cargado en 0.2 s (entrada 416 px, umbral 0.25)
+
+Carpeta: data/ejemplos  |  7 imágenes procesadas, 1 con error
+  Tiempo total 0.29 s  →  24.1 imágenes/s (incluye lectura y guardado)
+  Detecciones por clase: cartón 3, metal 2, plástico 2
+  Sin detección: 0 imágenes
+  ERROR archivo_danado.jpg: archivo dañado o no es una imagen: archivo_danado.jpg
+  Resultados: /app/outputs/resultados_lote.csv
+Tiempo total del contenedor (arranque + carga + 7 imágenes): 4.3 s
+
+======================================================================
+  3. Resultados fuera del contenedor (volumen montado en /app/outputs)
+======================================================================
+Modelo modelo_residuos_ampliado.pt cargado en 0.2 s (entrada 416 px, umbral 0.25)
+
+Imagen: caja_celular.jpg  (1080×1920 px)
+  1. cartón    confianza 0.85  caja [4.5, 238.2, 1065.8, 1836.0]
+  Tiempos (ms): validacion 8.1, preprocesamiento 1.3, inferencia 44.6, posprocesamiento 1.1 | total 55.1
+  Guardado: /app/outputs/caja_celular.json y la imagen anotada
+Modelo modelo_residuos_ampliado.pt cargado en 0.2 s (entrada 416 px, umbral 0.25)
+  fotograma 50: 1 detecciones, 19.7 ms
+  fotograma 100: 1 detecciones, 23.5 ms
+  fotograma 150: 1 detecciones, 25.9 ms
+  fotograma 200: 2 detecciones, 24.8 ms
+  fotograma 250: 1 detecciones, 24.6 ms
+  fotograma 300: 1 detecciones, 26.4 ms
+  fotograma 350: 1 detecciones, 23.1 ms
+  fotograma 400: 1 detecciones, 25.1 ms
+  fotograma 450: 1 detecciones, 24.0 ms
+  fotograma 500: 1 detecciones, 26.2 ms
+  fotograma 550: 1 detecciones, 25.4 ms
+
+Video: residuos_celular.mp4  |  572 fotogramas procesados (1 de cada 1, origen 30 fps)
+  Latencia: media 24.8 ms, mediana 24.4 ms, máx 53.0 ms
+  Velocidad sostenida: 40.3 fps | presupuesto 33.3 ms → 4 fotogramas fuera de tiempo (0.7 %)
+  Fotogramas con al menos una detección: 572 de 572
+  Video anotado: /app/outputs/residuos_celular_anotado.mp4
+Archivos generados en el host:
+total 27872
+drwxr-xr-x 3 jaycer jaycer     4096 Dec  2 16:41 .
+drwxr-xr-x 4 jaycer jaycer     4096 Dec  2 16:41 ..
+-rw-r--r-- 1 jaycer jaycer      534 Dec  2 16:41 caja_celular.json
+-rw-r--r-- 1 jaycer jaycer   228602 Dec  2 16:41 caja_celular_anotada.jpg
+drwxr-xr-x 2 jaycer jaycer     4096 Dec  2 16:41 logs
+-rw-r--r-- 1 jaycer jaycer 28294460 Dec  2 16:42 residuos_celular_anotado.mp4
+
+======================================================================
+  4. Manejo de errores dentro del contenedor
+======================================================================
+Modelo modelo_residuos_ampliado.pt cargado en 0.2 s (entrada 416 px, umbral 0.25)
+ERROR: no existe el archivo: data/no_existe.jpg
+Código de salida: 1  (1 = error controlado, como se espera)
+
+======================================================================
+  5. Medición de rendimiento
+======================================================================
+>>> nativo  (sin Docker, entorno .venv)
+
+=== Rendimiento · nativo ===
+   nativo | núcleos visibles 18 | límite CPU ninguno | límite RAM ninguno
+   Arranque: importación 2.40 s + carga del modelo 0.33 s = 2.73 s
+Lote (90 imágenes, mejor de 3):
+   individual      40.6 img/s  (  24.6 ms/img)
+   lote de 4       61.1 img/s  (  16.4 ms/img)
+   lote de 8       67.8 img/s  (  14.8 ms/img)
+Tiempo real simulado (residuos_celular.mp4):
+   1 de cada 1: media 39.9 ms | p95 46.1 ms | 25.1 fps | fuera de 33.3 ms: 96.5 %
+   1 de cada 2: media 51.1 ms | p95 66.6 ms | 19.6 fps | fuera de 66.7 ms: 4.9 %
+Memoria RAM pico del proceso: 619 MB
+Resultados: evidencia/20261202_163735/rendimiento/rendimiento_nativo.json
+
+>>> contenedor  (límites: ninguno)
+
+=== Rendimiento · contenedor ===
+   contenedor | núcleos visibles 18 | límite CPU ninguno | límite RAM ninguno
+   Arranque: importación 4.77 s + carga del modelo 0.47 s = 5.24 s
+Lote (90 imágenes, mejor de 3):
+   individual      18.3 img/s  (  54.6 ms/img)
+   lote de 4       25.9 img/s  (  38.6 ms/img)
+   lote de 8       30.6 img/s  (  32.7 ms/img)
+Tiempo real simulado (residuos_celular.mp4):
+   1 de cada 1: media 42.0 ms | p95 61.8 ms | 23.8 fps | fuera de 33.3 ms: 78.5 %
+   1 de cada 2: media 52.8 ms | p95 140.6 ms | 19.0 fps | fuera de 66.7 ms: 20.6 %
+Memoria RAM pico del proceso: 704 MB
+Resultados: /app/outputs/rendimiento_contenedor.json
+
+>>> edge_2cpu_2gb  (límites: --cpus=2 --memory=2g --memory-swap=2g)
+
+=== Rendimiento · edge_2cpu_2gb ===
+   contenedor | núcleos visibles 18 | límite CPU 2.0 | límite RAM 2048 MB
+   Arranque: importación 3.59 s + carga del modelo 0.30 s = 3.89 s
+Lote (90 imágenes, mejor de 3):
+   individual      15.9 img/s  (  62.8 ms/img)
+   lote de 4       18.8 img/s  (  53.3 ms/img)
+   lote de 8       16.0 img/s  (  62.3 ms/img)
+Tiempo real simulado (residuos_celular.mp4):
+   1 de cada 1: media 44.2 ms | p95 71.1 ms | 22.6 fps | fuera de 33.3 ms: 65.0 %
+   1 de cada 2: media 31.1 ms | p95 46.7 ms | 32.2 fps | fuera de 66.7 ms: 0.3 %
+Memoria RAM pico del proceso: 635 MB
+Resultados: /app/outputs/rendimiento_edge_2cpu_2gb.json
+
+>>> edge_1cpu_1gb  (límites: --cpus=1 --memory=1g --memory-swap=1g)
+
+=== Rendimiento · edge_1cpu_1gb ===
+   contenedor | núcleos visibles 18 | límite CPU 1.0 | límite RAM 1024 MB
+   Arranque: importación 4.15 s + carga del modelo 0.25 s = 4.40 s
+Lote (90 imágenes, mejor de 3):
+   individual      22.7 img/s  (  44.1 ms/img)
+   lote de 4       20.7 img/s  (  48.2 ms/img)
+   lote de 8       20.4 img/s  (  49.0 ms/img)
+Tiempo real simulado (residuos_celular.mp4):
+   1 de cada 1: media 38.9 ms | p95 64.9 ms | 25.7 fps | fuera de 33.3 ms: 55.8 %
+   1 de cada 2: media 31.2 ms | p95 40.6 ms | 32.0 fps | fuera de 66.7 ms: 0.0 %
+Memoria RAM pico del proceso: 547 MB
+Resultados: /app/outputs/rendimiento_edge_1cpu_1gb.json
+
+>>> edge_1cpu_1gb_sin_ajuste  (límites: --cpus=1 --memory=1g --memory-swap=1g -e PIPELINE_HILOS=torch)
+
+=== Rendimiento · edge_1cpu_1gb_sin_ajuste ===
+   contenedor | núcleos visibles 18 | límite CPU 1.0 | límite RAM 1024 MB
+   Arranque: importación 2.85 s + carga del modelo 1.90 s = 4.74 s
+Lote (90 imágenes, mejor de 3):
+   individual       2.6 img/s  ( 379.9 ms/img)
+   lote de 4        4.0 img/s  ( 250.0 ms/img)
+   lote de 8        4.7 img/s  ( 211.0 ms/img)
+Tiempo real simulado (residuos_celular.mp4):
+   1 de cada 1: media 338.0 ms | p95 405.7 ms | 3.0 fps | fuera de 33.3 ms: 100.0 %
+   1 de cada 2: media 352.4 ms | p95 496.1 ms | 2.8 fps | fuera de 66.7 ms: 100.0 %
+Memoria RAM pico del proceso: 598 MB
+Resultados: /app/outputs/rendimiento_edge_1cpu_1gb_sin_ajuste.json
+
+======================================================================
+  6. Tabla comparativa
+======================================================================
+| Métrica | nativo | contenedor | edge_2cpu_2gb | edge_1cpu_1gb | edge_1cpu_1gb_sin_ajuste |
+|---|---|---|---|---|---|
+| Dentro de un contenedor | no | sí | sí | sí | sí |
+| Núcleos visibles / límite de CPU | 18 / — | 18 / — | 18 / 2.0 | 18 / 1.0 | 18 / 1.0 |
+| Límite de RAM (MB) | — | — | 2048 | 1024 | 1024 |
+| Hilos de PyTorch | 9 | 9 | 2 | 1 | 9 |
+| Arranque: importación + modelo (s) | 2.73 | 5.24 | 3.89 | 4.40 | 4.74 |
+| Lote: individual (img/s) | 40.6 | 18.3 | 15.9 | 22.7 | 2.6 |
+| Lote: mejor tamaño (img/s) | 67.8 (lote de 8) | 30.6 (lote de 8) | 18.8 (lote de 4) | 20.7 (lote de 4) | 4.7 (lote de 8) |
+| Video: latencia media (ms) | 39.9 | 42.0 | 44.2 | 38.9 | 338.0 |
+| Video: latencia p95 (ms) | 46.1 | 61.8 | 71.1 | 64.9 | 405.7 |
+| Video: fps sostenidos | 25.1 | 23.8 | 22.6 | 25.7 | 3.0 |
+| Video 30 fps: fotogramas fuera de 33.3 ms (%) | 96.5 | 78.5 | 65.0 | 55.8 | 100.0 |
+| Video 1 de cada 2: fuera de 66.7 ms (%) | 4.9 | 20.6 | 0.3 | 0.0 | 100.0 |
+| Fotogramas con detección | 572 de 572 | 572 de 572 | 572 de 572 | 572 de 572 | 572 de 572 |
+| Memoria RAM pico (MB) | 619 | 704 | 635 | 547 | 598 |
+
+======================================================================
+  Listo
+======================================================================
+Toda la evidencia está en: evidencia/20261202_163735/
+  registro_completo.txt   lo que viste en pantalla
+  capas_de_la_imagen.txt  cómo quedó construida la imagen
+  salidas/                JSON, imagen y video anotados generados por el contenedor
+  rendimiento/            un JSON por entorno + comparacion.md
+
+Comprime esa carpeta (sin el video si pesa mucho) y compártela para el reporte.

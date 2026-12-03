@@ -1,0 +1,63 @@
+# =============================================================================
+#  Configuración del pipeline de detección de residuos reciclables
+#  Visión Inteligente · Unidad 4 · Actividad 4.1
+# =============================================================================
+#  Todo lo que puede cambiar entre una ejecución y otra vive aquí, y no dentro
+#  del código. Así el mismo script sirve en tu computadora, en un contenedor
+#  Docker o en otro equipo sin tocar una sola línea de Python.
+#
+#  Las rutas relativas se interpretan desde la carpeta raíz del proyecto
+#  (la carpeta que contiene a config/, src/ y models/).
+# =============================================================================
+
+modelo:
+  # Pesos entrenados en la Actividad 3.3 (YOLO11n, dataset ampliado).
+  ruta: models/modelo_residuos_ampliado.pt
+  # Dispositivo de cómputo: "cpu" o "cuda:0" si hubiera una GPU NVIDIA.
+  dispositivo: cpu
+
+preprocesamiento:
+  # REGLA DE ORO: debe ser el MISMO tamaño con el que se entrenó el modelo.
+  # En la Actividad 3.3 se entrenó con imgsz=416. Si se cambia, el programa
+  # no falla, pero predice peor sin avisar (la sección 5 del notebook lo mide).
+  tam_entrada: 416
+  # Gris neutro con el que se rellenan los bordes al hacer letterbox.
+  # Es el mismo valor que usa Ultralytics durante el entrenamiento.
+  valor_relleno: 114
+
+posprocesamiento:
+  # Confianza mínima para aceptar una detección (0 a 1).
+  umbral_confianza: 0.25
+  # Solapamiento (IoU) a partir del cual dos cajas de la misma clase se
+  # consideran el mismo objeto y la NMS elimina la de menor confianza.
+  umbral_iou_nms: 0.7
+  # Máximo de detecciones por imagen.
+  max_detecciones: 20
+
+# Nombres de las clases en el orden del entrenamiento (índice 0, 1, 2)
+# y su traducción para mostrar al usuario.
+clases:
+  - {id: cardboard, nombre: cartón,   color_bgr: [40, 120, 200]}
+  - {id: metal,     nombre: metal,    color_bgr: [180, 160, 40]}
+  - {id: plastic,   nombre: plástico, color_bgr: [60, 60, 220]}
+
+rendimiento:
+  # Hilos de CPU para la inferencia:
+  #   auto  → si Docker limita la CPU (--cpus), un hilo por núcleo permitido;
+  #           sin límite, decide PyTorch. (Recomendado.)
+  #   torch → no ajustar nada (comportamiento original de PyTorch).
+  #   un número → exactamente esa cantidad de hilos.
+  # La variable de entorno PIPELINE_HILOS tiene prioridad sobre este valor:
+  #   docker run -e PIPELINE_HILOS=torch ...
+  hilos: auto
+
+validacion_entrada:
+  extensiones_imagen: [.jpg, .jpeg, .png, .bmp, .webp]
+  extensiones_video: [.mp4, .avi, .mov, .mkv]
+  # Imágenes más pequeñas que esto se rechazan: no hay información suficiente.
+  lado_minimo_px: 32
+
+salidas:
+  carpeta: outputs
+  guardar_imagenes_anotadas: true
+  archivo_log: outputs/logs/pipeline.log

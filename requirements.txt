@@ -1,0 +1,20 @@
+# =============================================================================
+#  Dependencias del detector de residuos (Actividad 4.2)
+#  Versiones fijas = las mismas con las que se probó el pipeline (4.1 y 4.2).
+#  Fijarlas evita que una actualización futura cambie el comportamiento.
+# =============================================================================
+#
+#  Orden de instalación recomendado (lo hacen solos el Dockerfile y
+#  scripts/instalar_nativo.sh):
+#    1) PyTorch para CPU desde su índice propio (sin las librerías CUDA):
+#       pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchvision==0.29.2
+#    2) pip install -r requirements.txt
+#    3) Cambiar OpenCV por su versión sin interfaz gráfica (no necesita libGL):
+#       pip uninstall -y opencv-python opencv-python-headless
+#       pip install --no-deps opencv-python-headless==5.0.0.93
+
+torch==2.15.0            # red neuronal (versión CPU, ver paso 1)
+torchvision==0.29.2      # NMS (batched_nms) y conversión de cajas
+ultralytics==8.4.224     # lee el archivo .pt del modelo (entrenado con 8.4.215)
+numpy>=1.26              # arreglos de imágenes
+pyyaml>=6.0              # lectura de config/config.yaml

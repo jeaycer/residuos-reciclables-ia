@@ -1,0 +1,27 @@
+{
+  "fuente": "data/ejemplos/caja_celular.jpg",
+  "ancho": 1080,
+  "alto": 1920,
+  "detecciones": [
+    {
+      "clase_id": 0,
+      "clase": "cardboard",
+      "nombre": "cartón",
+      "confianza": 0.8513,
+      "caja": [
+        4.5,
+        238.2,
+        1065.8,
+        1836.0
+      ]
+    }
+  ],
+  "tiempos_ms": {
+    "validacion": 8.143506000124034,
+    "preprocesamiento": 1.3134449998233322,
+    "inferencia": 44.56075600000986,
+    "posprocesamiento": 1.0982230000990967
+  },
+  "error": null,
+  "latencia_total_ms": 55.12
+}
